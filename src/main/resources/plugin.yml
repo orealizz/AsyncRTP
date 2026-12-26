@@ -1,0 +1,10 @@
+name: AsyncRTP
+version: '${version}'
+
+main: su.funtime.rtp.AsyncRTP
+api-version: '26.3'
+load: POSTWORLD
+depend: [FunLibrary, AdrenalinGUI, FunEco]
+commands:
+  rtp:
+    aliases: [randomport, randomtp, tpr, rp, randomteleport]

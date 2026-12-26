@@ -1,0 +1,77 @@
+titles:
+  successful:
+    title: "<gradient:#FF7900:#EDB747>Успешно!</gradient>"
+    subtitle: "<#FFFFE6>Вы телепортированы на <#FF6600><x> <y> <z>"
+    times: "10;60;15"
+  not-found:
+    title: "<#FF0000>Точка не найдена"
+    subtitle: "<#FFFFE6>Попробуйте ещё раз"
+    times: "10;60;15"
+
+
+
+
+search:
+  max-attempts: 30
+  timeout: 10s
+  max-concurrent-searches: 5
+
+  pool:
+    enabled: true
+    capacity: 25
+    refill-interval: 20t
+    expiration: 5m
+
+effects:
+  FIRE_RESISTANCE:
+    level: 1
+    ticks: 300
+  SLOW_FALLING:
+    level: 2
+    ticks: 100
+
+cooldown:
+  default: 4m
+
+types:
+  small:
+    terrain: "1500;1500"
+    center: "0;0"
+    offset: "0;10;0"
+    world: world
+    effects: [ FIRE_RESISTANCE, SLOW_FALLING ]
+  big:
+    price: 250000
+    terrain: "2400;2400"
+    offset: "0;10;0"
+    center: "0;0"
+    world: world
+    effects: [ FIRE_RESISTANCE, SLOW_FALLING ]
+  nether:
+    terrain: "1500;1500"
+    offset: "0;10;0"
+    center: "0;0"
+    price: 250000
+    world: world_nether
+    effects: [ FIRE_RESISTANCE, SLOW_FALLING ]
+  event:
+    terrain: "500;500"
+    center: "<eventX>;<eventZ>"
+    offset: "0;10;0"
+    price: 250000
+    world: world
+    effects: [ FIRE_RESISTANCE, SLOW_FALLING ]
+  copper_dungeon:
+    terrain: "250;250"
+    center: "2000;2000"
+    height: "-42;-62"
+    price: 250000
+    world: world
+    effects: [ FIRE_RESISTANCE ]
+  warden_city:
+    terrain: "250;250"
+    center: "-2000;-2000"
+    height: "-42;-62"
+    price: 250000
+    world: world
+    effects: [ FIRE_RESISTANCE ]

@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "menuId": "rtp"
+  },
+  "title": "<white><font:'minecraft:rtp'>0A1B2z2C</font><font:'minecraft:default'><lang:space.-67></font><yellow><font:'minecraft:rtp_numbers_1'>250,000 $</font><font:'minecraft:default'><lang:space.-127></font><font:'minecraft:rtp_numbers_2'>250,000 $</font><font:'minecraft:default'><lang:space.35></font><font:'minecraft:rtp_numbers_2'>250,000 $</font><font:'minecraft:default'><lang:space.-127></font><font:'minecraft:rtp_numbers_3'>250,000 $</font><font:'minecraft:default'><lang:space.35></font><font:'minecraft:rtp_numbers_3'>250,000 $</font>",
+  "rows": 6,
+  "pattern": [
+    "SSSSSCCCC",
+    "SSSSSCCCC",
+    "BBBBBWWWW",
+    "BBBBBWWWW",
+    "EEEEENNNN",
+    "EEEEENNNN"
+  ],
+  "nodes": {
+    "W": {
+      "material": "PAPER",
+      "customModelData": 1,
+      "name": "<#FF0000>☢<#FF6600> Город Вардена",
+      "lore": [
+        " <#FF6600>➥ Нажмите<#FFFFE6>, чтобы телепортироваться",
+        "<#FF6600>$ <#FFFFE6>Цена:<#FFFF00> 250,000 Монет",
+        "<#FF6600>● <#FFFFE6>Использование:<#FFFF00> /rtp warden_city"
+      ]
+    },
+    "S": {
+      "material": "PAPER",
+      "customModelData": 1,
+      "name": "<#FF0000>✝<#FF6600> Маленькая территория",
+      "lore": [
+        " <#FF6600>➥ Нажмите<#FFFFE6>, чтобы телепортироваться",
+        "",
+        "<#FF6600>● <#FFFFE6>Использование:<#FFFF00> /rtp small"
+      ]
+    },
+    "E": {
+      "material": "PAPER",
+      "customModelData": 1,
+      "name": "<#FF0000>☄<#FF6600> Ближе к ивенту",
+      "lore": [
+        " <#FF6600>➥ Нажмите<#FFFFE6>, чтобы телепортироваться",
+        "<#FF6600>$ <#FFFFE6>Цена:<#FFFF00> 250,000 Монет",
+        "<#FF6600>● <#FFFFE6>Использование:<#FFFF00> /rtp event",
+        "",
+        "<#FF6600>●<#FFFFE6> Телепортация работает только на серверные ивенты"
+      ]
+    },
+    "B": {
+      "material": "PAPER",
+      "customModelData": 1,
+      "name": "<#FF0000>✝<#FF6600> Большая территория",
+      "lore": [
+        " <#FF6600>➥ Нажмите<#FFFFE6>, чтобы телепортироваться",
+        "<#FF6600>$ <#FFFFE6>Цена:<#FFFF00> 250,000 Монет",
+        "<#FF6600>● <#FFFFE6>Использование:<#FFFF00> /rtp big"
+      ]
+    },
+    "N": {
+      "material": "PAPER",
+      "customModelData": 1,
+      "name": "<#FF0000>🔥<#FF6600> Нижний мир",
+      "lore": [
+        " <#FF6600>➥ Нажмите<#FFFFE6>, чтобы телепортироваться",
+        "<#FF6600>$ <#FFFFE6>Цена:<#FFFF00> 250,000 Монет",
+        "<#FF6600>● <#FFFFE6>Использование:<#FFFF00> /rtp nether"
+      ]
+    },
+    "C": {
+      "material": "PAPER",
+      "customModelData": 1,
+      "name": "<#FF0000>⚚<#FF6600> Медный данж",
+      "lore": [
+        " <#FF6600>➥ Нажмите<#FFFFE6>, чтобы телепортироваться",
+        "<#FF6600>$ <#FFFFE6>Цена:<#FFFF00> 250,000 Монет",
+        "<#FF6600>● <#FFFFE6>Использование:<#FFFF00> /rtp copper_dungeon"
+      ]
+    }
+  }
+}
